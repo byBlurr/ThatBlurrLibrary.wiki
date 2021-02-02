@@ -7,3 +7,4 @@ This is simply a small library of methods I use in the majority of my projects.
 - [SQL Helper Methods](https://github.com/byBlurr/ThatBlurrLibrary/wiki/SQL-Helper)
 - Encryption
 - HttpRequests
+- JSON
